@@ -1,0 +1,4 @@
+# The launcher's text for this app (key and value lines)
+title MetalMaster
+kind system
+text A Sega Master System emulator.
