@@ -1,4 +1,4 @@
-MetalMaster 0.5.0.2 beta, build cbab8f66: our changes to code that is other people's (GPLv3 section 5(a))
+MetalMaster 0.5.0.3 beta, build 2816c269: our changes to code that is other people's (GPLv3 section 5(a))
 
 apps/sms/third_party/smsplus/
   retro-go's SMS Plus (Charles MacDonald's emulator), copied on 2026-11-23 without its files that state no licence;
@@ -17,3 +17,5 @@ patches/circle/
   0004, 2026-12-04: lib/usb/usbgamepadxboxone.cpp, the Xbox One and Series pads' Xbox button.
   0005, 2026-12-20: lib/net/dnsclient.cpp, the DNS client looks for its answer every 10 ms (not used here).
   0006, 2026-12-20: lib/net/tcpconnection.cpp, TCP's receive window 44 segments (not used here).
+  0007, 2026-12-27: lib/usb/usbgamepadxbox360.cpp, usbgamepadxboxone.cpp, usbgamepad8bitdo.cpp, usbgamepadps4.cpp and
+        usbgamepadswitchpro.cpp, a pad's rumble (the PS4's LEDs too) sent without waiting for the USB transfer.

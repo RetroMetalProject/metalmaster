@@ -1,6 +1,6 @@
 # Licences
 
-MetalMaster 0.5.0.2 beta, build cbab8f66. Everything here not listed below is MetalMaster's own: **GPL-3.0-or-later**,
+MetalMaster 0.5.0.3 beta, build 2816c269. Everything here not listed below is MetalMaster's own: **GPL-3.0-or-later**,
 Copyright (c) 2026 David Crespo Tascón (`COPYING`).
 
 | Path | Licence | Notes |
@@ -9,7 +9,7 @@ Copyright (c) 2026 David Crespo Tascón (`COPYING`).
 | `apps/sms/third_party/z80emu/` | "This code is free, do whatever you want with it" (Lin Ke-Fong) | z80emu 1.1.3, with its `z80config.h` and `z80user.h` for SMS Plus |
 | `apps/sms/third_party/emu2413/` | MIT (`LICENSE`, Mitsutaka Okazaki) | emu2413 (`a99067f`, github.com/digital-sound-antiques/emu2413), unmodified: the FM chip |
 | `apps/sms/third_party/emu76489/` | MIT (`LICENSE`, Mitsutaka Okazaki) | emu76489 (`c0fa097`, github.com/digital-sound-antiques/emu76489), unmodified: the PSG |
-| `components/rmui/fonts/` | Public domain | Made by `tools/psf2c.py` from console-setup's Terminus Bold and VGA fonts ("All console fonts are public domain by nature") |
+| `components/rmui/fonts/` | Public domain | Made by `tools/psf2c.py` from console-setup's Terminus Bold and VGA fonts ("All console fonts are public domain by nature"), and `fixed5x7.h` by `tools/pcf2c.py` from X11's font-misc-misc ("Public domain font.  Share and enjoy."), its zero our own |
 | `components/rmnetui/web/*.woff2` | Public domain | The file server's page's web fonts, made from the Terminus fonts above |
 | `components/rmnetui/qrcodegen.c`, `qrcodegen.h` | MIT | Project Nayuki's QR Code generator library (github.com/nayuki/QR-Code-generator, `v1.8.0`), unchanged; its notice in each file |
 | `components/rmnet/rmnet.cpp`'s `brcmf_*_le` structures | ISC (Broadcom Corporation, 2012; the notice is in the file) | The Wi-Fi chip's scan results, as Circle's `driver_circle.cpp` declares them |

@@ -5,15 +5,15 @@
 # version: the catalog's; build: its ID, as ABOUT shows it; tag: the release's, which the workflow checks
 # channel: the catalog's (the third number even, stable; odd, test)
 id sms
-version 0.5.0.2-beta
-build cbab8f66
-tag v0.5.0.2-beta
+version 0.5.0.3-beta
+build 2816c269
+tag v0.5.0.3-beta
 channel stable
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalmaster
 firmware 0641c5bf25d185d5bf25d8dcafd1da6dc8fdbf68
 
-zip sms-0.5.0.2-beta.zip pi3,pi4,pi5
+zip sms-0.5.0.3-beta.zip pi3,pi4,pi5
 keep cmdline.txt
 file APPS/sms/COPYING card/COPYING 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 file APPS/sms/LICENCE.armstub card/LICENCE.armstub 71bdbe5f3d6b3048c8cc8f62b7e56fda67d6844a1175dd8b2ea3b0ac1225410f
@@ -29,7 +29,7 @@ file APPS/sms/bcm2712-rpi-cm5l-cm5io.dtb firmware/bcm2712-rpi-cm5l-cm5io.dtb 51e
 file APPS/sms/bcm2712d0-rpi-5-b.dtb firmware/bcm2712d0-rpi-5-b.dtb 9003c3b6243a0fa0b19b30ac6cae7e9f5fe8dc93d9342064a2623f4916040abd
 file APPS/sms/cmdline.txt card/cmdline.txt 238c41978656fef1de5d88815f7f0dab1645434f05d1e4c446ae1ce7260eae22
 file APPS/sms/info.txt card/info.txt 940d9ca1e5edadd6578af4152224c7eae4f64c1737405e2493da95dfedc4576f
-file APPS/sms/kernel8-rpi4.img out/kernel8-rpi4.img 3fc63c71223aece6580fae15e6f6f38d5dc8da882d92d0e85dd18b25aaebd32d
-file APPS/sms/kernel8.img out/kernel8.img b5530984a44a5f0d312629432ff78160eedba1139be56d1ac797f73291fd274b
-file APPS/sms/kernel_2712.img out/kernel_2712.img 54a43b159b2d997cbae2db38e7aa978c3db6866c3473925d1dd8ce8849afa834
+file APPS/sms/kernel8-rpi4.img out/kernel8-rpi4.img 1aaaca6a4656c7676116d10c133c72ffa1d764ce4a15e7b971a441181a7486ab
+file APPS/sms/kernel8.img out/kernel8.img 3649e7c8011d22aa105aa4974c97b9774f3a35df99dc295758a2a88da11bb249
+file APPS/sms/kernel_2712.img out/kernel_2712.img cd84039c17fffd8fe4aea579e176facb9288d502ff482e3d091a9221c87336d2
 file APPS/sms/overlays/bcm2712d0.dtbo firmware/overlays/bcm2712d0.dtbo b73210c9256ff4b4963365f9acc49c0f7449f17eeddf21355e23dd011da899ec

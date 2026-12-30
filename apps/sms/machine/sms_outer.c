@@ -26,6 +26,6 @@ const emu_outer_t sms_outer = {
 	{"A Sega Master System emulator for the Raspberry Pi",
 	 "Built on Circle (Rene Stange) and circle-stdlib (Stephan M\xFChlstrasser); SMS Plus (Charles MacDonald), z80emu (Lin "
 	 "Ke-Fong), emu2413 and emu76489 (Mitsutaka Okazaki).",
-	 "The games are yours: put them anywhere on the card. Master System is Sega's; not affiliated with Sega.", 0},
+	 "Put your games in the SMS/ folder. Master System is Sega's; not affiliated with Sega.", 0},
 	3, s_Controls,
 	"MetalMaster", METALMASTER_VERSION, "https://github.com/RetroMetalProject/metalmaster"};

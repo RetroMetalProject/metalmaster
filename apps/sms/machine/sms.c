@@ -358,6 +358,14 @@ static const char *size_set(int v)
 }
 #endif
 
+// RaspMetal: ASPECT RATIO TV: the console's 5.37 MHz pixel, 8:7 (composite's NATIVE the same 640 samples as before)
+static void pixel_shape(int width, int *num, int *den)
+{
+    (void)width;
+    *num = 8;
+    *den = 7;
+}
+
 const emu_machine_t SMS_MACHINE = {
 #if SMS_GG
     .id = "gg",
@@ -387,6 +395,7 @@ const emu_machine_t SMS_MACHINE = {
     .palette_label = palette_label,
     .color = color,
     .color_rgb = color_rgb,             // RaspMetal
+    .pixel_shape = pixel_shape,         // RaspMetal
     .load = load,
     .unload = unload,
     .pal = pal,
