@@ -24,6 +24,14 @@
 
 #include "shared.h"
 
+/* RaspMetal: the state goes to the platform's file and comes from it, not a file of its own; the bytes counted */
+#include <stdbool.h>
+extern bool emu_state_out(const void *data, size_t n);
+extern bool emu_state_in(void *data, size_t n);
+size_t sms_state_bytes;
+#define fwrite(p, size, n, f) ((void)(f), sms_state_bytes += (size_t)(size) * (n), emu_state_out(p, (size_t)(size) * (n)))
+#define fread(p, size, n, f) ((void)(f), sms_state_bytes += (size_t)(size) * (n), emu_state_in(p, (size_t)(size) * (n)))
+
 /*
 state: sizeof sms=8216
 state: sizeof vdp=16524

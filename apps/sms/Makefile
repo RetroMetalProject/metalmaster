@@ -16,7 +16,7 @@ OBJS	= main.o \
 	  $(SMSPLUS)/sms.o $(SMSPLUS)/state.o $(SMSPLUS)/system.o $(SMSPLUS)/tms.o $(SMSPLUS)/vdp.o \
 	  $(SMSPLUS)/sound/sound.o \
 	  third_party/z80emu/z80emu.o third_party/emu2413/emu2413.o third_party/emu76489/emu76489.o \
-	  emu_kernel.o rmfan.o emu_screens.o rmui.o rmlink.o rmsettings.o rmclock.o rmnet.o udpconnection.o rmnetui.o rmnetui_pi.o rmfileserver.o qrcodegen.o rmfiles.o rmapps.o rminput.o rmpadmap.o rmvideo.o rmsound.o usbdevicefactory.o usbgamepadxboxone.o \
+	  emu_kernel.o rmfan.o rmsplash.o rmsplashdraw.o emu_screens.o emu_states.o rmui.o rmlink.o rmsettings.o rmclock.o rmnet.o udpconnection.o rmnetui.o rmnetui_pi.o rmfileserver.o qrcodegen.o rmfiles.o rmapps.o rminput.o rmpadmap.o rmvideo.o rmsound.o usbdevicefactory.o usbgamepadxboxone.o \
 	  emu_outer.o rminputui.o rminputui_pi.o emu_card.o emu_files.o rmlook.o rmlookvideo.o rmbrowse.o rmimage.o rmimagedevice.o fm.o fmscreen.o fmkeys.o fmhost.o machine/sms_outer.o
 
 # the core's build, as the ESP32 version's: retro-go's smsplus, z80emu, the Master System (not the Game Gear)

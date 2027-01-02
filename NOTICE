@@ -1,8 +1,9 @@
-MetalMaster 0.5.0.4 beta, build 3c67d027: our changes to code that is other people's (GPLv3 section 5(a))
+MetalMaster 0.5.2 beta, build d87e51d5: our changes to code that is other people's (GPLv3 section 5(a))
 
 apps/sms/third_party/smsplus/
   retro-go's SMS Plus (Charles MacDonald's emulator), copied on 2026-11-23 without its files that state no licence;
-  our changes marked RaspMetal: shared.h's 32-bit types, tms.c's malloc.
+  our changes marked RaspMetal: shared.h's 32-bit types, tms.c's malloc; since 2027-01-02, a save state given to the
+  platform (state.c).
 
 apps/sms/machine/sms.c
   David Crespo's Master System glue, from an ESP32 version, changed since 2026-11-23, each change marked RaspMetal.

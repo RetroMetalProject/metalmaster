@@ -28,4 +28,4 @@ const emu_outer_t sms_outer = {
 	 "Ke-Fong), emu2413 and emu76489 (Mitsutaka Okazaki).",
 	 "Put your games in the SMS/ folder. Master System is Sega's; not affiliated with Sega.", 0},
 	3, s_Controls,
-	"MetalMaster", METALMASTER_VERSION, "https://github.com/RetroMetalProject/metalmaster"};
+	"MetalMaster", METALMASTER_VERSION, "https://github.com/RetroMetalProject/metalmaster", 0, 0, 0, "metalmaster"};

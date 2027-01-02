@@ -8,6 +8,6 @@
 #ifndef RM_SMS_VERSION_H
 #define RM_SMS_VERSION_H
 
-#define METALMASTER_VERSION	"0.5.0.4 beta"
+#define METALMASTER_VERSION	"0.5.2 beta"
 
 #endif

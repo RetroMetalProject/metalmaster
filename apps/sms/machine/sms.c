@@ -289,37 +289,33 @@ static uint8_t *battery(size_t *len)
 // After smsplus's state, which holds no FM: "FM01" and the YM2413's registers, when it runs
 static const char FM_TAG[4] = { 'F', 'M', '0', '1' };
 
-static int state_save(const char *path)
+extern size_t sms_state_bytes;                  // smsplus's state.c
+
+static int state_write(void)
 {
-    FILE *f = fopen(path, "wb");
-    if (!f) {
-        return -1;
-    }
-    system_save_state(f);
+    sms_state_bytes = 0;
+    system_save_state(NULL);
     if (fm_running()) {
         uint8_t regs[FM_REGS];
         fm_registers(regs);
-        fwrite(FM_TAG, sizeof(FM_TAG), 1, f);
-        fwrite(regs, sizeof(regs), 1, f);
+        emu_state_out(FM_TAG, sizeof(FM_TAG));
+        emu_state_out(regs, sizeof(regs));
     }
-    return fclose(f) == 0 ? 0 : -1;
+    return emu_state_out(NULL, 0) ? 0 : -1;     // whether all of it was written
 }
 
-static int state_load(const char *path)
+static int state_read(size_t n)
 {
-    FILE *f = fopen(path, "rb");
-    if (!f) {
-        return -1;
-    }
-    system_load_state(f);
+    sms_state_bytes = 0;
+    system_load_state(NULL);
     char tag[sizeof(FM_TAG)];
     uint8_t regs[FM_REGS];
-    if (fread(tag, sizeof(tag), 1, f) == 1 && !memcmp(tag, FM_TAG, sizeof(tag)) && fread(regs, sizeof(regs), 1, f) == 1) {
+    if (n >= sms_state_bytes + sizeof(tag) + sizeof(regs) && emu_state_in(tag, sizeof(tag)) && !memcmp(tag, FM_TAG, sizeof(tag)) &&
+        emu_state_in(regs, sizeof(regs))) {
         fm_set_registers(regs);         // sound_init() made the YM2413 anew
     }
-    fclose(f);
     update_palette();
-    return 0;
+    return n >= sms_state_bytes ? 0 : -1;
 }
 
 static void stat(char *out, size_t n)
@@ -404,8 +400,8 @@ const emu_machine_t SMS_MACHINE = {
     .samples = samples,
     .reset = reset,
     .battery = battery,
-    .state_save = state_save,
-    .state_load = state_load,
+    .state_write = state_write,
+    .state_read = state_read,
     .stat = stat,
 #if SMS_GG
     .setting = "SIZE",                  // the default to be chosen on a CRT
